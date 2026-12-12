@@ -1,0 +1,152 @@
+{
+ "format": "liuren-live/1",
+ "id": 4,
+ "url": "https://github.com/arlen-liang/liuren-bench/issues/4",
+ "owner": "arlen-liang",
+ "question": "2026年12月10日（明天）搬家能否顺利、无阻滞",
+ "category": "出行",
+ "deadline": "2026-12-11",
+ "sealed_at": "2026-12-09 08:29:45",
+ "cast": {
+  "time": "2026-12-09 08:28",
+  "chart": {
+   "format": "liuren-chart/1",
+   "engine": "liuren-core 0.1.0",
+   "input": {
+    "day": "丁巳",
+    "month_general": "寅",
+    "hour": "辰"
+   },
+   "school": {
+    "guiren": "甲牛",
+    "daynight": "卯酉",
+    "shehai": "count",
+    "shehai_count_gan": true,
+    "zishi": "子初",
+    "true_solar": false
+   },
+   "plate": {
+    "子": "戌",
+    "丑": "亥",
+    "寅": "子",
+    "卯": "丑",
+    "辰": "寅",
+    "巳": "卯",
+    "午": "辰",
+    "未": "巳",
+    "申": "午",
+    "酉": "未",
+    "戌": "申",
+    "亥": "酉"
+   },
+   "generals": {
+    "子": "后",
+    "丑": "贵",
+    "寅": "蛇",
+    "卯": "雀",
+    "辰": "合",
+    "巳": "勾",
+    "午": "龙",
+    "未": "空",
+    "申": "虎",
+    "酉": "常",
+    "戌": "玄",
+    "亥": "阴"
+   },
+   "noble": {
+    "period": "昼",
+    "direction": "顺"
+   },
+   "lessons": [
+    {
+     "up": "巳",
+     "down": "丁",
+     "general": "空"
+    },
+    {
+     "up": "卯",
+     "down": "巳",
+     "general": "勾"
+    },
+    {
+     "up": "卯",
+     "down": "巳",
+     "general": "勾"
+    },
+    {
+     "up": "丑",
+     "down": "卯",
+     "general": "雀"
+    }
+   ],
+   "method": {
+    "gate": "贼克",
+    "name": "重审"
+   },
+   "transmissions": [
+    {
+     "branch": "丑",
+     "general": "雀",
+     "kin": "子",
+     "void": true
+    },
+    {
+     "branch": "亥",
+     "general": "贵",
+     "kin": "官",
+     "void": false
+    },
+    {
+     "branch": "酉",
+     "general": "阴",
+     "kin": "财",
+     "void": false
+    }
+   ],
+   "void": [
+    "子",
+    "丑"
+   ],
+   "time": {
+    "beijing": "2026-12-09 08:28:00",
+    "local": "2026-12-09 08:28:00",
+    "true_solar": false,
+    "longitude": null,
+    "year": "丙午",
+    "month": "庚子",
+    "day": "丁巳",
+    "hour": "辰",
+    "month_general": "寅",
+    "solar_term": {
+     "name": "小雪",
+     "at": "2026-11-22 15:23:08"
+    }
+   }
+  }
+ },
+ "flags": [],
+ "verdicts": [
+  {
+   "sealed_at": "2026-12-09 08:29:45",
+   "source": "issue",
+   "author": "arlen-liang",
+   "judge": {
+    "model": "k3-256k",
+    "harness": "hermes",
+    "skill": "liuren-skill 0.1",
+    "tools": true
+   },
+   "complete": true,
+   "outcome": "不成",
+   "window": null,
+   "confidence": 0.6,
+   "basis": "重审课事逆先难，官鬼旺居中传，初传子孙空亡，勾陈临支主迟滞；贵人顺布、末传太阴闭户，阻滞而非破败",
+   "judge_key": "k3-256k · hermes · liuren-skill 0.1 · 可用工具",
+   "self_reported": true,
+   "hindsight": false,
+   "falsifiable": true
+  }
+ ],
+ "result": null,
+ "status": "待开奖"
+}
